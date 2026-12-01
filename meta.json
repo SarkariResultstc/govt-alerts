@@ -1,5 +1,5 @@
 {
-  "run_count": 220,
+  "run_count": 221,
   "site_fails": {
     "RPSC": 8,
     "RSSB": 8,
@@ -19,8 +19,22 @@
     "NTA Notice Board Archive": 10,
     "DRDO": 8,
     "Indian Railways": 4,
-    "Employment News": 4,
-    "LIC India": 1
+    "Employment News": 4
   },
-  "wp_pending": []
+  "wp_pending": [
+    {
+      "site": "RBI",
+      "title": "RBI issues Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64076",
+      "attempts": 0,
+      "added": 1796104716
+    },
+    {
+      "site": "AIIMS Exams",
+      "title": "Corrigendum No: 50/2026 Revised Scheduled for the Departmental Assessment in online mode for the Ph.D. Programme January 2027 Session",
+      "link": "https://rrpdocuments.aiimsexams.ac.in/1796021916086-418425608.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261201%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T055426Z&X-Amz-Expires=604800&X-Amz-Signature=4d706988ed71acf157ad18f20ab538bf4444cc528a24b80b9a5ae394f8fff935&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+      "attempts": 0,
+      "added": 1796104716
+    }
+  ]
 }
