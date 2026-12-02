@@ -1,5 +1,5 @@
 {
-  "run_count": 221,
+  "run_count": 222,
   "site_fails": {
     "RPSC": 8,
     "RSSB": 8,
@@ -35,6 +35,13 @@
       "link": "https://rrpdocuments.aiimsexams.ac.in/1796021916086-418425608.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261201%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T055426Z&X-Amz-Expires=604800&X-Amz-Signature=4d706988ed71acf157ad18f20ab538bf4444cc528a24b80b9a5ae394f8fff935&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
       "attempts": 0,
       "added": 1796104716
+    },
+    {
+      "site": "UPPSC",
+      "title": "CLICK HERE TO DOWNLOAD ADMIT CARD FOR ADVT. NO.- A-1/E-1/2026, COMBINED STATE / UPPER SUBORDINATE SERVICES (PCS) (GEN./SPL.) (PRE.) EXAM.-2026.",
+      "link": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac",
+      "attempts": 0,
+      "added": 1796172422
     }
   ]
 }
