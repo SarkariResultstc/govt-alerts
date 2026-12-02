@@ -1,5 +1,5 @@
 {
-  "run_count": 222,
+  "run_count": 223,
   "site_fails": {
     "RPSC": 8,
     "RSSB": 8,
@@ -23,25 +23,67 @@
   },
   "wp_pending": [
     {
-      "site": "RBI",
-      "title": "RBI issues Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026",
-      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64076",
-      "attempts": 0,
-      "added": 1796104716
-    },
-    {
-      "site": "AIIMS Exams",
-      "title": "Corrigendum No: 50/2026 Revised Scheduled for the Departmental Assessment in online mode for the Ph.D. Programme January 2027 Session",
-      "link": "https://rrpdocuments.aiimsexams.ac.in/1796021916086-418425608.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261201%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261201T055426Z&X-Amz-Expires=604800&X-Amz-Signature=4d706988ed71acf157ad18f20ab538bf4444cc528a24b80b9a5ae394f8fff935&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
-      "attempts": 0,
-      "added": 1796104716
-    },
-    {
       "site": "UPPSC",
       "title": "CLICK HERE TO DOWNLOAD ADMIT CARD FOR ADVT. NO.- A-1/E-1/2026, COMBINED STATE / UPPER SUBORDINATE SERVICES (PCS) (GEN./SPL.) (PRE.) EXAM.-2026.",
       "link": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac",
       "attempts": 0,
       "added": 1796172422
+    },
+    {
+      "site": "IBPS",
+      "title": "PSB Lateral Recruitment of Specialist Officers Registration From 01-Dec-2026",
+      "link": "https://ibpsreg.ibps.in/psbltoct26/",
+      "attempts": 0,
+      "added": 1796249230
+    },
+    {
+      "site": "IBPS",
+      "title": "SBI Recruitment of SCO (Rajbhasha Adhikari (JMGS-I)) Registration From 30-Nov-2026",
+      "link": "https://ibpsreg.ibps.in/sbirajmoct26/",
+      "attempts": 0,
+      "added": 1796249230
+    },
+    {
+      "site": "UPPSC",
+      "title": "NOTICE REGARDING ADVT. NO:A-1/E-1/2026, COMBINED STATE / UPPER SUBORDINATE SERVI..",
+      "link": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+RsnWHAqahrS4",
+      "attempts": 0,
+      "added": 1796249230
+    },
+    {
+      "site": "UPPSC",
+      "title": "06 Dec 2026 NOTICE REGARDING ADVT. NO:A-1/E-1/2026, COMBINED STATE / UPPER SUBORDINATE SERVICES (PCS) (GEN./SPL.) (PRE.) EXAM.-2026",
+      "link": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+Rs6zm6dVAmDC",
+      "attempts": 0,
+      "added": 1796249230
+    },
+    {
+      "site": "SEBI",
+      "title": "Notice of attachment of Bank account dated December 02, 2026 issued under RC 9324 of 2026 drawn against Rushabh Pradeep Shroff (PAN: ATZPS8741C)",
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-account-dated-december-02-2026-issued-under-rc-9324-of-2026-drawn-against-rushabh-pradeep-shroff-pan-atzps8741c-_106031.html",
+      "attempts": 0,
+      "added": 1796249230
+    },
+    {
+      "site": "SEBI",
+      "title": "Notice of attachment of Demt account dated December 02, 2026 issued under RC 9324 of 2026 drawn against Rushabh Pradeep Shroff (PAN: ATZPS8741C)",
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demt-account-dated-december-02-2026-issued-under-rc-9324-of-2026-drawn-against-rushabh-pradeep-shroff-pan-atzps8741c-_106033.html",
+      "attempts": 0,
+      "added": 1796249230
+    },
+    {
+      "site": "SEBI",
+      "title": "Notice of Attachment dated November 30, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited in the matter of Investowryght Research Analytics Private Limited",
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notice-of-attachment-dated-november-30-2026-issued-under-rc-no-9319-of-2026-drawn-against-investowryght-research-analytics-private-limited-in-the-matter-of-investowryght-research-analytics-private-l-_106035.html",
+      "attempts": 0,
+      "added": 1796249230
+    },
+    {
+      "site": "AIIMS Exams",
+      "title": "Notice No. 180/2026: Schedule of Skill Test for Group Code 37,41 & 53 of CRE-5",
+      "link": "https://rrpdocuments.aiimsexams.ac.in/1796211252075-258943283.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261202%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T220607Z&X-Amz-Expires=604800&X-Amz-Signature=11d4ca8612a5bfe724e7bd33daa047623d148bb562482a23f73c05553f90bf6d&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+      "attempts": 0,
+      "added": 1796249230
     }
   ]
 }
