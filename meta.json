@@ -1,5 +1,5 @@
 {
-  "run_count": 224,
+  "run_count": 225,
   "site_fails": {
     "RPSC": 8,
     "RSSB": 8,
@@ -20,64 +20,29 @@
     "DRDO": 8,
     "Indian Railways": 4,
     "Employment News": 4,
-    "LIC India": 1
+    "IBPS": 1
   },
   "wp_pending": [
     {
-      "site": "IBPS",
-      "title": "PSB Lateral Recruitment of Specialist Officers Registration From 01-Dec-2026",
-      "link": "https://ibpsreg.ibps.in/psbltoct26/",
+      "site": "UP Police Board (UPPBPB)",
+      "title": "LATEST NOTICE: उपनिरीक्षक नागरिक पुलिस एवं समकक्ष पदों पर सीधी भर्ती -2026 की विज्ञप्ति का प्रकाशन ।",
+      "link": "https://uppbpb.gov.in/FilesUploaded/Notice/1- Application Form Vigyapti Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
       "attempts": 0,
-      "added": 1796249230
-    },
-    {
-      "site": "IBPS",
-      "title": "SBI Recruitment of SCO (Rajbhasha Adhikari (JMGS-I)) Registration From 30-Nov-2026",
-      "link": "https://ibpsreg.ibps.in/sbirajmoct26/",
-      "attempts": 0,
-      "added": 1796249230
-    },
-    {
-      "site": "UPPSC",
-      "title": "NOTICE REGARDING ADVT. NO:A-1/E-1/2026, COMBINED STATE / UPPER SUBORDINATE SERVI..",
-      "link": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+RsnWHAqahrS4",
-      "attempts": 0,
-      "added": 1796249230
-    },
-    {
-      "site": "UPPSC",
-      "title": "06 Dec 2026 NOTICE REGARDING ADVT. NO:A-1/E-1/2026, COMBINED STATE / UPPER SUBORDINATE SERVICES (PCS) (GEN./SPL.) (PRE.) EXAM.-2026",
-      "link": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+Rs6zm6dVAmDC",
-      "attempts": 0,
-      "added": 1796249230
+      "added": 1796381224
     },
     {
       "site": "SEBI",
-      "title": "Notice of attachment of Bank account dated December 02, 2026 issued under RC 9324 of 2026 drawn against Rushabh Pradeep Shroff (PAN: ATZPS8741C)",
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-account-dated-december-02-2026-issued-under-rc-9324-of-2026-drawn-against-rushabh-pradeep-shroff-pan-atzps8741c-_106031.html",
+      "title": "Notice of Demand issued under RC No. 9330 of 2026 drawn against Tirumala Lakshmi Venkata Ramesh (PAN – ADMPT9962D) in the matter of Shares Bazaar Pvt Ltd.- Research Analyst",
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9330-of-2026-drawn-against-tirumala-lakshmi-venkata-ramesh-pan-admpt9962d-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst_106059.html",
       "attempts": 0,
-      "added": 1796249230
+      "added": 1796381224
     },
     {
       "site": "SEBI",
-      "title": "Notice of attachment of Demt account dated December 02, 2026 issued under RC 9324 of 2026 drawn against Rushabh Pradeep Shroff (PAN: ATZPS8741C)",
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demt-account-dated-december-02-2026-issued-under-rc-9324-of-2026-drawn-against-rushabh-pradeep-shroff-pan-atzps8741c-_106033.html",
+      "title": "Notice of Demand dated December 03, 2026 issued under RC No. 9329 of 2026 drawn against Saket Jalan (PAN: ABSPJ5836A) in the matter of Orange Rich Financials and its proprietor Mr. Saket Jalan",
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-dated-december-03-2026-issued-under-rc-no-9329-of-2026-drawn-against-saket-jalan-pan-abspj5836a-in-the-matter-of-orange-rich-financials-and-its-proprietor-mr-saket-jalan_106057.html",
       "attempts": 0,
-      "added": 1796249230
-    },
-    {
-      "site": "SEBI",
-      "title": "Notice of Attachment dated November 30, 2026 issued under RC No. 9319 of 2026 drawn against Investowryght Research Analytics Private Limited in the matter of Investowryght Research Analytics Private Limited",
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notice-of-attachment-dated-november-30-2026-issued-under-rc-no-9319-of-2026-drawn-against-investowryght-research-analytics-private-limited-in-the-matter-of-investowryght-research-analytics-private-l-_106035.html",
-      "attempts": 0,
-      "added": 1796249230
-    },
-    {
-      "site": "AIIMS Exams",
-      "title": "Notice No. 180/2026: Schedule of Skill Test for Group Code 37,41 & 53 of CRE-5",
-      "link": "https://rrpdocuments.aiimsexams.ac.in/1796211252075-258943283.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261202%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T220607Z&X-Amz-Expires=604800&X-Amz-Signature=11d4ca8612a5bfe724e7bd33daa047623d148bb562482a23f73c05553f90bf6d&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
-      "attempts": 0,
-      "added": 1796249230
+      "added": 1796381224
     }
   ]
 }
