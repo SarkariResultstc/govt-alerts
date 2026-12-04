@@ -1,5 +1,5 @@
 {
-  "run_count": 225,
+  "run_count": 226,
   "site_fails": {
     "RPSC": 8,
     "RSSB": 8,
@@ -19,8 +19,7 @@
     "NTA Notice Board Archive": 10,
     "DRDO": 8,
     "Indian Railways": 4,
-    "Employment News": 4,
-    "IBPS": 1
+    "Employment News": 4
   },
   "wp_pending": [
     {
