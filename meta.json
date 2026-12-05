@@ -1,5 +1,5 @@
 {
-  "run_count": 227,
+  "run_count": 228,
   "site_fails": {
     "RPSC": 8,
     "RSSB": 8,
@@ -19,8 +19,7 @@
     "NTA Notice Board Archive": 10,
     "DRDO": 8,
     "Indian Railways": 4,
-    "Employment News": 4,
-    "IBPS": 1
+    "Employment News": 4
   },
   "wp_pending": [
     {
@@ -43,6 +42,13 @@
       "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-dated-december-03-2026-issued-under-rc-no-9329-of-2026-drawn-against-saket-jalan-pan-abspj5836a-in-the-matter-of-orange-rich-financials-and-its-proprietor-mr-saket-jalan_106057.html",
       "attempts": 0,
       "added": 1796381224
+    },
+    {
+      "site": "AIIMS Exams",
+      "title": "Notice No.181/2026 for conduct of Departmental Assessment for Fellowship Programme-Jan 2027 session in Offline mode",
+      "link": "https://rrpdocuments.aiimsexams.ac.in/1796452560260-58834382.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261205%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261205T101545Z&X-Amz-Expires=604800&X-Amz-Signature=3deda5522ca0743b11fcf2f029b0131bd38377684e12d004e36f8e4e038413c7&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+      "attempts": 0,
+      "added": 1796465852
     }
   ]
 }
