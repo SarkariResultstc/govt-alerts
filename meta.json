@@ -1,13 +1,13 @@
 {
-  "run_count": 229,
+  "run_count": 230,
   "site_fails": {
     "RPSC": 8,
     "RSSB": 8,
     "MPPSC": 8,
-    "HPSC": 8,
-    "HPPSC": 4,
-    "Bihar Board Online": 6,
-    "ESIC": 11,
+    "HPSC": 9,
+    "HPPSC": 5,
+    "Bihar Board Online": 7,
+    "ESIC": 12,
     "EPFO": 10,
     "GPAT": 14,
     "ICAR NTA": 15,
@@ -17,32 +17,11 @@
     "CSBC (Bihar Police Constable)": 12,
     "BPSSC (Bihar Police SI)": 5,
     "NTA Notice Board Archive": 10,
-    "DRDO": 8,
+    "DRDO": 9,
     "Indian Railways": 4,
     "Employment News": 4
   },
   "wp_pending": [
-    {
-      "site": "UP Police Board (UPPBPB)",
-      "title": "LATEST NOTICE: उपनिरीक्षक नागरिक पुलिस एवं समकक्ष पदों पर सीधी भर्ती -2026 की विज्ञप्ति का प्रकाशन ।",
-      "link": "https://uppbpb.gov.in/FilesUploaded/Notice/1- Application Form Vigyapti Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
-      "attempts": 0,
-      "added": 1796381224
-    },
-    {
-      "site": "SEBI",
-      "title": "Notice of Demand issued under RC No. 9330 of 2026 drawn against Tirumala Lakshmi Venkata Ramesh (PAN – ADMPT9962D) in the matter of Shares Bazaar Pvt Ltd.- Research Analyst",
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9330-of-2026-drawn-against-tirumala-lakshmi-venkata-ramesh-pan-admpt9962d-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst_106059.html",
-      "attempts": 0,
-      "added": 1796381224
-    },
-    {
-      "site": "SEBI",
-      "title": "Notice of Demand dated December 03, 2026 issued under RC No. 9329 of 2026 drawn against Saket Jalan (PAN: ABSPJ5836A) in the matter of Orange Rich Financials and its proprietor Mr. Saket Jalan",
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-dated-december-03-2026-issued-under-rc-no-9329-of-2026-drawn-against-saket-jalan-pan-abspj5836a-in-the-matter-of-orange-rich-financials-and-its-proprietor-mr-saket-jalan_106057.html",
-      "attempts": 0,
-      "added": 1796381224
-    },
     {
       "site": "AIIMS Exams",
       "title": "Notice No.181/2026 for conduct of Departmental Assessment for Fellowship Programme-Jan 2027 session in Offline mode",
