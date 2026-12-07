@@ -1,5 +1,5 @@
 {
-  "run_count": 234,
+  "run_count": 235,
   "site_fails": {
     "RPSC": 8,
     "RSSB": 8,
@@ -19,7 +19,37 @@
     "NTA Notice Board Archive": 10,
     "DRDO": 9,
     "Indian Railways": 4,
-    "Employment News": 4
+    "Employment News": 4,
+    "LIC India": 1
   },
-  "wp_pending": []
+  "wp_pending": [
+    {
+      "site": "SEBI",
+      "title": "Certificate No. RC9331 of 2026 Notice of Demand in respect of VCK Share & Stock Broking Services Ltd. (PAN: AAACV8988P) in the matter of VCK Share & Stock Broking Services Ltd.",
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/certificate-no-rc9331-of-2026-notice-of-demand-in-respect-of-vck-share-and-stock-broking-services-ltd-pan-aaacv8988p-in-the-matter-of-vck-share-and-stock-broking-services-ltd-_106124.html",
+      "attempts": 0,
+      "added": 1796657660
+    },
+    {
+      "site": "SEBI",
+      "title": "SEBI Order for Compliance - Notice of Attachment of Demat Account and Mutual Fund Folios for Recovery Certificate No.5455 of 2022 against Mr. Ravikumar Parmar in the matter of Gala Global Products Ltd.",
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-notice-of-attachment-of-demat-account-and-mutual-fund-folios-for-recovery-certificate-no-5455-of-2022-against-mr-ravikumar-parmar-in-the-matter-of-gala-global-products-ltd-_106110.html",
+      "attempts": 0,
+      "added": 1796657660
+    },
+    {
+      "site": "SEBI",
+      "title": "SEBI Order for Compliance - Notice of Attachment of Bank/Post office Account for Recovery Certificate No.5455 of 2022 against Mr. Ravikumar Parmar in the matter of Gala Global Products Ltd.",
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-notice-of-attachment-of-bank-post-office-account-for-recovery-certificate-no-5455-of-2022-against-mr-ravikumar-parmar-in-the-matter-of-gala-global-products-ltd-_106108.html",
+      "attempts": 0,
+      "added": 1796657660
+    },
+    {
+      "site": "BPSC",
+      "title": "Important Notice: For the post of Exploration & Excavation Officer/Assistant Director (Conservation)/ Conservation Officer under Art & Culture Dept., Govt. of Bihar. (Advt. No. 27/2026)",
+      "link": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-k1n7fl.pdf",
+      "attempts": 0,
+      "added": 1796657660
+    }
+  ]
 }
