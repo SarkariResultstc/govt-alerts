@@ -1,5 +1,5 @@
 {
-  "run_count": 236,
+  "run_count": 237,
   "site_fails": {
     "RPSC": 8,
     "RSSB": 8,
@@ -19,7 +19,8 @@
     "NTA Notice Board Archive": 10,
     "DRDO": 9,
     "Indian Railways": 4,
-    "Employment News": 4
+    "Employment News": 4,
+    "LIC India": 1
   },
   "wp_pending": [
     {
@@ -49,6 +50,55 @@
       "link": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-k1n7fl.pdf",
       "attempts": 0,
       "added": 1796657660
+    },
+    {
+      "site": "IBPS",
+      "title": "RCF Recruitment of Various Posts Registration From 05-Dec-2026",
+      "link": "https://ibpsreg.ibps.in/rcfvpjul26/",
+      "attempts": 0,
+      "added": 1796745284
+    },
+    {
+      "site": "IBPS",
+      "title": "IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
+      "link": "https://ibpsreg.ibps.in/ippbcsenov26/",
+      "attempts": 0,
+      "added": 1796745284
+    },
+    {
+      "site": "IBPS",
+      "title": "DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
+      "link": "https://ibpsreg.ibps.in/dpaaaesep26/",
+      "attempts": 0,
+      "added": 1796745284
+    },
+    {
+      "site": "IBPS",
+      "title": "RBI Recruitment for the Post of Officers Registration From 04-Dec-2026",
+      "link": "https://ibpsreg.ibps.in/rbiocsgaug26/",
+      "attempts": 0,
+      "added": 1796745284
+    },
+    {
+      "site": "UPPSC",
+      "title": "18 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-6/E-1/2025,CHIKITSA ADHIKARI (UNANI) (SCREENING) EXAM- 2025",
+      "link": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdU6CwtSiK9FV",
+      "attempts": 0,
+      "added": 1796745284
+    },
+    {
+      "site": "UPPSC",
+      "title": "17 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-2/E-1/2024,ASSISTANT ARCHITECT (PUBLIC WORKS DEPARTMENT)(SCREENING) EXAM- 2024",
+      "link": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+Rk8wikTKYNC3",
+      "attempts": 0,
+      "added": 1796745284
+    },
+    {
+      "site": "UPPSC",
+      "title": "16 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-6/E-1/2025,INSPECTOR OF DRUGS (SCREENING) EXAM- 2025",
+      "link": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+RofQbbMEYPWR",
+      "attempts": 0,
+      "added": 1796745284
     }
   ]
 }
