@@ -1,5 +1,5 @@
 {
-  "run_count": 240,
+  "run_count": 241,
   "site_fails": {
     "RPSC": 8,
     "RSSB": 8,
@@ -21,5 +21,62 @@
     "Indian Railways": 4,
     "Employment News": 5
   },
-  "wp_pending": []
+  "wp_pending": [
+    {
+      "site": "AIIMS Exams",
+      "title": "Corrigendum No.52/2026: Common Recruitment Examination-5(CRE-5)",
+      "link": "https://rrpdocuments.aiimsexams.ac.in/1796902633662-932263203.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261210%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261210T195131Z&X-Amz-Expires=604800&X-Amz-Signature=4df222509cb67cc7d0170044fe165a01933e24e401df1accf9f3f87028e63bdf&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+      "attempts": 0,
+      "added": 1796932594
+    },
+    {
+      "site": "UPPSC",
+      "title": "NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO: D-6/E-1/2025..",
+      "link": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXTix3EUgE4v",
+      "attempts": 0,
+      "added": 1796932594
+    },
+    {
+      "site": "UPPSC",
+      "title": "CLICK HERE TO DOWNLOAD EXAM DISTRICT SLIP FOR ADVT. NO.-D-6/E-1/2026, MEDICAL OFFICER COMMUNITY HEALTH (AYURVEDIC AND UNANI) (SCREENING) EXAM- 2025, DATED-19/12/2026....",
+      "link": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc",
+      "attempts": 0,
+      "added": 1796932594
+    },
+    {
+      "site": "UPPSC",
+      "title": "CLICK HERE TO DOWNLOAD EXAM DISTRICT SLIP FOR ADVT. NO.-D-2/E-1/2024, ASSISTANT ARCHITECT (PUBLIC WORKS DEPARTMENT)(SCREENING) EXAM-2024 DATED-17/12/2026....",
+      "link": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc",
+      "attempts": 0,
+      "added": 1796932594
+    },
+    {
+      "site": "UPPSC",
+      "title": "CLICK HERE TO DOWNLOAD EXAM DISTRICT SLIP FOR ADVT. NO.-D-6/E-1/2026, INSPECTOR OF DRUGS (SCREENING) EXAM-2025 DATED-16/12/2026, CHIKITSA ADHIKARI (UNANI) (SCREENING) EXAM-2025 DATED-18/12/2026....",
+      "link": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc",
+      "attempts": 0,
+      "added": 1796932594
+    },
+    {
+      "site": "UP Police Board (UPPBPB)",
+      "title": "LATEST NOTICE: उ०प्र० पुलिस में आरक्षी नागरिक पुलिस एवं समकक्ष पदों पर सीधी भर्ती-2026 के सम्बन्ध में सूचना / विज्ञप्ति",
+      "link": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
+      "attempts": 0,
+      "added": 1796932594
+    },
+    {
+      "site": "SEBI",
+      "title": "Notice of Demand issued under RC No. 9335 of 2026 drawn against- Shares Bazaar Private Limited (ABECS9026N) [Defaulter] in the matter of- Shares Bazaar Pvt. Ltd.- Research Analyst",
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9335-of-2026-drawn-against-shares-bazaar-private-limited-abecs9026n-defaulter-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst_106198.html",
+      "attempts": 0,
+      "added": 1796932594
+    },
+    {
+      "site": "SEBI",
+      "title": "Notice of Demand under Recovery certificate number 9336 of 2026 dated December 10, 2026 issued to Ms. Prasanna Lakshmi Atluri (BUTPA3403M) [Defaulter] in the matter of Shares Bazaar Pvt. Ltd. – Research Analyst",
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-under-recovery-certificate-number-9336-of-2026-dated-december-10-2026-issued-to-ms-prasanna-lakshmi-atluri-butpa3403m-defaulter-in-the-matter-of-shares-bazaar-pvt-ltd-resear-_106183.html",
+      "attempts": 0,
+      "added": 1796932594
+    }
+  ]
 }
