@@ -1,5 +1,5 @@
 {
-  "run_count": 241,
+  "run_count": 242,
   "site_fails": {
     "RPSC": 8,
     "RSSB": 8,
@@ -77,6 +77,13 @@
       "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-under-recovery-certificate-number-9336-of-2026-dated-december-10-2026-issued-to-ms-prasanna-lakshmi-atluri-butpa3403m-defaulter-in-the-matter-of-shares-bazaar-pvt-ltd-resear-_106183.html",
       "attempts": 0,
       "added": 1796932594
+    },
+    {
+      "site": "DSSSB",
+      "title": "Admit Card link for the exam scheduled from 14th & 15th Dec 2026",
+      "link": "https://cdn.digialm.com/EForms/configuredHtml/1258/103744/IpnEbV4cM7m9V2De6q/login.html",
+      "attempts": 0,
+      "added": 1796982960
     }
   ]
 }
