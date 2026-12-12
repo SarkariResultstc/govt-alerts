@@ -1,5 +1,5 @@
 {
-  "run_count": 242,
+  "run_count": 243,
   "site_fails": {
     "RPSC": 8,
     "RSSB": 8,
@@ -84,6 +84,34 @@
       "link": "https://cdn.digialm.com/EForms/configuredHtml/1258/103744/IpnEbV4cM7m9V2De6q/login.html",
       "attempts": 0,
       "added": 1796982960
+    },
+    {
+      "site": "UPPSC",
+      "title": "NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2026..",
+      "link": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdT0mxBhStGXU",
+      "attempts": 0,
+      "added": 1797044271
+    },
+    {
+      "site": "UPPSC",
+      "title": "20 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2026, CHIKITSA ADHIKARI (AYURVED) (SCREENING) EXAM- 2025, DATED:-20/12/20.....",
+      "link": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdSKBHxcde6Zz",
+      "attempts": 0,
+      "added": 1797044271
+    },
+    {
+      "site": "UPPSC",
+      "title": "19 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2026, MEDICAL OFFICER COMMUNITY HEALTH (AYURVEDIC AND UNANI) (SCREENING) .....",
+      "link": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdYJzrHu4vNjy",
+      "attempts": 0,
+      "added": 1797044271
+    },
+    {
+      "site": "SEBI",
+      "title": "Notice of Demand under Recovery Certificate No. 9334 of 2026 issued against Bhupal Nanavath (BYYPN2941Q) in the matter of Shares Bazaar Pvt. Ltd.- Research Analyst.",
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-under-recovery-certificate-no-9334-of-2026-issued-against-bhupal-nanavath-byypn2941q-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst-_106230.html",
+      "attempts": 0,
+      "added": 1797044271
     }
   ]
 }
