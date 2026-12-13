@@ -1,5 +1,5 @@
 {
-  "run_count": 244,
+  "run_count": 245,
   "site_fails": {
     "RPSC": 8,
     "RSSB": 8,
@@ -20,17 +20,9 @@
     "DRDO": 10,
     "Indian Railways": 4,
     "Employment News": 5,
-    "BPSC": 1,
-    "BSSC": 1
+    "IBPS": 1
   },
   "wp_pending": [
-    {
-      "site": "DSSSB",
-      "title": "Admit Card link for the exam scheduled from 14th & 15th Dec 2026",
-      "link": "https://cdn.digialm.com/EForms/configuredHtml/1258/103744/IpnEbV4cM7m9V2De6q/login.html",
-      "attempts": 0,
-      "added": 1796982960
-    },
     {
       "site": "UPPSC",
       "title": "NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2026..",
@@ -79,6 +71,13 @@
       "link": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdZ7bJ9EmQn9n",
       "attempts": 0,
       "added": 1797096888
+    },
+    {
+      "site": "UPPSC",
+      "title": "CLICK HERE TO DOWNLOAD ADMIT CARD FOR ADVT. NO.-D-6/E-1/2026, INSPECTOR OF DRUGS (SCREENING) EXAM-2025 DATED-16/12/2026....",
+      "link": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac",
+      "attempts": 0,
+      "added": 1797145452
     }
   ]
 }
