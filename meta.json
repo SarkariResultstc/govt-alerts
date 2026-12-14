@@ -1,5 +1,5 @@
 {
-  "run_count": 246,
+  "run_count": 247,
   "site_fails": {
     "RPSC": 8,
     "RSSB": 8,
@@ -20,36 +20,22 @@
     "DRDO": 10,
     "Indian Railways": 4,
     "Employment News": 5,
-    "IBPS": 2
+    "IBPS": 3
   },
   "wp_pending": [
-    {
-      "site": "UPPSC",
-      "title": "NOTICE REGARDING ANSWER KEY FOR ADVT. NO. A-1/E-1/2026, COMBINED STATE / UPPER S..",
-      "link": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdZ7bJ9EmQn9n",
-      "attempts": 0,
-      "added": 1797096888
-    },
-    {
-      "site": "UPPSC",
-      "title": "CLICK HERE TO DOWNLOAD EXAM DISTRICT SLIP FOR ADVT. NO.-D-6/E-1/2026, CHIKITSA ADHIKARI (AYURVED) (SCREENING) EXAM- 2025, DATED-20/12/2026....",
-      "link": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc",
-      "attempts": 0,
-      "added": 1797096888
-    },
-    {
-      "site": "UPPSC",
-      "title": "NOTICE REGARDING ANSWER KEY FOR ADVT. NO. A-1/E-1/2026, COMBINED STATE / UPPER SUBORDINATE SERVICES (PRE.) EXAMINATION - 2026",
-      "link": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdZ7bJ9EmQn9n",
-      "attempts": 0,
-      "added": 1797096888
-    },
     {
       "site": "UPPSC",
       "title": "CLICK HERE TO DOWNLOAD ADMIT CARD FOR ADVT. NO.-D-6/E-1/2026, INSPECTOR OF DRUGS (SCREENING) EXAM-2025 DATED-16/12/2026....",
       "link": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac",
       "attempts": 0,
       "added": 1797145452
+    },
+    {
+      "site": "UPPSC",
+      "title": "CLICK HERE TO DOWNLOAD ADMIT CARD FOR ADVT. NO.-D-2/E-1/2024, ASSISTANT ARCHITECT (PUBLIC WORKS DEPARTMENT)(SCREENING) EXAM- 2024, DATED-17/12/2026....",
+      "link": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac",
+      "attempts": 0,
+      "added": 1797243852
     }
   ]
 }
