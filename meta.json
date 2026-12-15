@@ -1,5 +1,5 @@
 {
-  "run_count": 247,
+  "run_count": 248,
   "site_fails": {
     "RPSC": 8,
     "RSSB": 8,
@@ -25,17 +25,38 @@
   "wp_pending": [
     {
       "site": "UPPSC",
-      "title": "CLICK HERE TO DOWNLOAD ADMIT CARD FOR ADVT. NO.-D-6/E-1/2026, INSPECTOR OF DRUGS (SCREENING) EXAM-2025 DATED-16/12/2026....",
-      "link": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac",
-      "attempts": 0,
-      "added": 1797145452
-    },
-    {
-      "site": "UPPSC",
       "title": "CLICK HERE TO DOWNLOAD ADMIT CARD FOR ADVT. NO.-D-2/E-1/2024, ASSISTANT ARCHITECT (PUBLIC WORKS DEPARTMENT)(SCREENING) EXAM- 2024, DATED-17/12/2026....",
       "link": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac",
       "attempts": 0,
       "added": 1797243852
+    },
+    {
+      "site": "UPPSC",
+      "title": "NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2025..",
+      "link": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdT0mxBhStGXU",
+      "attempts": 0,
+      "added": 1797320711
+    },
+    {
+      "site": "UPPSC",
+      "title": "CLICK HERE TO DOWNLOAD ADMIT CARD FOR ADVT. NO.-D-6/E-1/2025, CHIKITSA ADHIKARI (UNANI) (SCREENING) EXAM- 2025 (S-11/30), DATED-18/12/2026....",
+      "link": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac",
+      "attempts": 0,
+      "added": 1797320711
+    },
+    {
+      "site": "UPPSC",
+      "title": "CLICK HERE TO DOWNLOAD ADMIT CARD FOR ADVT. NO.-D-6/E-1/2025, INSPECTOR OF DRUGS (SCREENING) EXAM-2025 DATED-16/12/2026....",
+      "link": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac",
+      "attempts": 0,
+      "added": 1797320711
+    },
+    {
+      "site": "UPPSC",
+      "title": "CLICK HERE TO DOWNLOAD EXAM DISTRICT SLIP FOR ADVT. NO.-D-6/E-1/2025, CHIKITSA ADHIKARI (AYURVED) (SCREENING) EXAM- 2025, DATED-20/12/2026....",
+      "link": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc",
+      "attempts": 0,
+      "added": 1797320711
     }
   ]
 }
