@@ -1,5 +1,5 @@
 {
-  "run_count": 248,
+  "run_count": 249,
   "site_fails": {
     "RPSC": 8,
     "RSSB": 8,
@@ -23,13 +23,6 @@
     "IBPS": 3
   },
   "wp_pending": [
-    {
-      "site": "UPPSC",
-      "title": "CLICK HERE TO DOWNLOAD ADMIT CARD FOR ADVT. NO.-D-2/E-1/2024, ASSISTANT ARCHITECT (PUBLIC WORKS DEPARTMENT)(SCREENING) EXAM- 2024, DATED-17/12/2026....",
-      "link": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac",
-      "attempts": 0,
-      "added": 1797243852
-    },
     {
       "site": "UPPSC",
       "title": "NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2025..",
@@ -57,6 +50,27 @@
       "link": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc",
       "attempts": 0,
       "added": 1797320711
+    },
+    {
+      "site": "UPPSC",
+      "title": "15 Jan 2027 NOTICE REGARDING EMAIL-ID OF UPPSC...",
+      "link": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdfIF8nH3Lczl",
+      "attempts": 0,
+      "added": 1797390935
+    },
+    {
+      "site": "SEBI",
+      "title": "Notice of Demand Issued under RC No. 9338 of 2026 drawn against- Avadhut Dinkar Sathe (BCSPS7915K) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited",
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9338-of-2026-drawn-against-avadhut-dinkar-sathe-bcsps7915k-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limited_106291.html",
+      "attempts": 0,
+      "added": 1797390935
+    },
+    {
+      "site": "SEBI",
+      "title": "Notice of Demand Issued under RC No. 9337 of 2026 drawn against- Avadhut Sathe Trading Academy Private Limited (AATCA1675K) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited",
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9337-of-2026-drawn-against-avadhut-sathe-trading-academy-private-limited-aatca1675k-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limite-_106289.html",
+      "attempts": 0,
+      "added": 1797390935
     }
   ]
 }
