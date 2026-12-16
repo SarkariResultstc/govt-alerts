@@ -1,5 +1,5 @@
 {
-  "run_count": 250,
+  "run_count": 251,
   "site_fails": {
     "RPSC": 8,
     "RSSB": 8,
@@ -25,34 +25,6 @@
   "wp_pending": [
     {
       "site": "UPPSC",
-      "title": "NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2025..",
-      "link": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdT0mxBhStGXU",
-      "attempts": 0,
-      "added": 1797320711
-    },
-    {
-      "site": "UPPSC",
-      "title": "CLICK HERE TO DOWNLOAD ADMIT CARD FOR ADVT. NO.-D-6/E-1/2025, CHIKITSA ADHIKARI (UNANI) (SCREENING) EXAM- 2025 (S-11/30), DATED-18/12/2026....",
-      "link": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac",
-      "attempts": 0,
-      "added": 1797320711
-    },
-    {
-      "site": "UPPSC",
-      "title": "CLICK HERE TO DOWNLOAD ADMIT CARD FOR ADVT. NO.-D-6/E-1/2025, INSPECTOR OF DRUGS (SCREENING) EXAM-2025 DATED-16/12/2026....",
-      "link": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac",
-      "attempts": 0,
-      "added": 1797320711
-    },
-    {
-      "site": "UPPSC",
-      "title": "CLICK HERE TO DOWNLOAD EXAM DISTRICT SLIP FOR ADVT. NO.-D-6/E-1/2025, CHIKITSA ADHIKARI (AYURVED) (SCREENING) EXAM- 2025, DATED-20/12/2026....",
-      "link": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc",
-      "attempts": 0,
-      "added": 1797320711
-    },
-    {
-      "site": "UPPSC",
       "title": "15 Jan 2027 NOTICE REGARDING EMAIL-ID OF UPPSC...",
       "link": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdfIF8nH3Lczl",
       "attempts": 0,
@@ -71,6 +43,13 @@
       "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9337-of-2026-drawn-against-avadhut-sathe-trading-academy-private-limited-aatca1675k-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limite-_106289.html",
       "attempts": 0,
       "added": 1797390935
+    },
+    {
+      "site": "SEBI",
+      "title": "Notice of Demand Issued under RC No. 9339 of 2026 drawn against- Gouri Avadhut Sathe (BIUPS6942Q) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited",
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9339-of-2026-drawn-against-gouri-avadhut-sathe-biups6942q-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limited_106305.html",
+      "attempts": 0,
+      "added": 1797459428
     }
   ]
 }
