@@ -1,5 +1,5 @@
 {
-  "run_count": 252,
+  "run_count": 253,
   "site_fails": {
     "RPSC": 8,
     "RSSB": 8,
@@ -50,6 +50,27 @@
       "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9339-of-2026-drawn-against-gouri-avadhut-sathe-biups6942q-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limited_106305.html",
       "attempts": 0,
       "added": 1797459428
+    },
+    {
+      "site": "UPPSC",
+      "title": "CLICK HERE TO DOWNLOAD ADMIT CARD FOR ADVT. NO.-D-6/E-1/2025, CHIKITSA ADHIKARI (AYURVED) (SCREENING) EXAM- 2025(S-09/05), DATED-20/12/2026....",
+      "link": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac",
+      "attempts": 0,
+      "added": 1797497281
+    },
+    {
+      "site": "UP Police Board (UPPBPB)",
+      "title": "LATEST NOTICE: उत्तर प्रदेश पुलिस उपनिरीक्षक (गोपनीय), पुलिस सहायक उपनिरीक्षक (लिपिक) एवं पुलिस सहायक उपनिरीक्षक (लेखा) के पदों पर सीधी भर्ती -2026 की विज्ञप्ति का प्रकाशन",
+      "link": "https://uppbpb.gov.in/FilesUploaded/Notice/vig_17122026468041f3-100b-42af-b723-4af0beba2241.pdf",
+      "attempts": 0,
+      "added": 1797497281
+    },
+    {
+      "site": "AIIMS Exams",
+      "title": "Online Registration for the recruitment of Junior Residents for Jan 2027 has been started",
+      "link": "https://www.aiimsexams.ac.in/advertisement/6b1faea82d7ed01f5539d826",
+      "attempts": 0,
+      "added": 1797497281
     }
   ]
 }
