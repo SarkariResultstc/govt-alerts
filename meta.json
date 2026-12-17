@@ -1,5 +1,5 @@
 {
-  "run_count": 255,
+  "run_count": 256,
   "site_fails": {
     "RPSC": 8,
     "RSSB": 8,
@@ -21,7 +21,7 @@
     "Indian Railways": 4,
     "Employment News": 5,
     "IBPS": 3,
-    "SSC": 2
+    "SSC": 3
   },
   "wp_pending": [
     {
