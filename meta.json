@@ -1,5 +1,5 @@
 {
-  "run_count": 258,
+  "run_count": 259,
   "site_fails": {
     "RPSC": 8,
     "RSSB": 8,
@@ -21,16 +21,10 @@
     "Indian Railways": 4,
     "Employment News": 5,
     "IBPS": 3,
-    "SSC": 3
+    "SSC": 3,
+    "LIC India": 1
   },
   "wp_pending": [
-    {
-      "site": "SEBI",
-      "title": "Notice of Demand Issued under RC No. 9339 of 2026 drawn against- Gouri Avadhut Sathe (BIUPS6942Q) [“Defaulter”] in the matter of- Avadhut Sathe Trading Academy Private Limited",
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9339-of-2026-drawn-against-gouri-avadhut-sathe-biups6942q-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limited_106305.html",
-      "attempts": 0,
-      "added": 1797459428
-    },
     {
       "site": "UPPSC",
       "title": "CLICK HERE TO DOWNLOAD ADMIT CARD FOR ADVT. NO.-D-6/E-1/2025, CHIKITSA ADHIKARI (AYURVED) (SCREENING) EXAM- 2025(S-09/05), DATED-20/12/2026....",
