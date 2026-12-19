@@ -1,5 +1,5 @@
 {
-  "run_count": 263,
+  "run_count": 264,
   "site_fails": {
     "RPSC": 8,
     "RSSB": 8,
@@ -22,7 +22,15 @@
     "Employment News": 5,
     "IBPS": 3,
     "SSC": 3,
-    "SBI Careers": 1
+    "LIC India": 1
   },
-  "wp_pending": []
+  "wp_pending": [
+    {
+      "site": "AIIMS Exams",
+      "title": "Notice No. 188/2026 regarding Date, Time & Venue for Departmental Assessment (Stage-II) for Fellowship Programme-Jan 2027 session",
+      "link": "https://rrpdocuments.aiimsexams.ac.in/1797669821095-734343635.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261219%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261219T133233Z&X-Amz-Expires=604800&X-Amz-Signature=690ada197e3adc97a6cc5ebd4c2e718cbede2c790e13dd39fe44f4c505b78c0d&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+      "attempts": 0,
+      "added": 1797687187
+    }
+  ]
 }

@@ -1,11 +1,5 @@
 [
   {
-    "site": "UPPSC",
-    "title": "16 Dec 2026 NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-6/E-1/2025,INSPECTOR OF DRUGS (SCREENING) EXAM- 2025",
-    "link": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+RofQbbMEYPWR",
-    "time_utc": "2026-12-08T15:54:00.382150+00:00"
-  },
-  {
     "site": "AIIMS Exams",
     "title": "Corrigendum No.52/2026: Common Recruitment Examination-5(CRE-5)",
     "link": "https://rrpdocuments.aiimsexams.ac.in/1796902633662-932263203.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261210%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261210T195131Z&X-Amz-Expires=604800&X-Amz-Signature=4df222509cb67cc7d0170044fe165a01933e24e401df1accf9f3f87028e63bdf&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
@@ -178,5 +172,11 @@
     "title": "Online Registration for the recruitment of Junior Residents for Jan 2027 has been started",
     "link": "https://www.aiimsexams.ac.in/advertisement/6b1faea82d7ed01f5539d826",
     "time_utc": "2026-12-17T08:47:52.170759+00:00"
+  },
+  {
+    "site": "AIIMS Exams",
+    "title": "Notice No. 188/2026 regarding Date, Time & Venue for Departmental Assessment (Stage-II) for Fellowship Programme-Jan 2027 session",
+    "link": "https://rrpdocuments.aiimsexams.ac.in/1797669821095-734343635.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261219%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261219T133233Z&X-Amz-Expires=604800&X-Amz-Signature=690ada197e3adc97a6cc5ebd4c2e718cbede2c790e13dd39fe44f4c505b78c0d&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+    "time_utc": "2026-12-19T13:32:52.612989+00:00"
   }
 ]
