@@ -1,10 +1,10 @@
 {
-  "run_count": 269,
+  "run_count": 270,
   "site_fails": {
-    "RPSC": 8,
-    "RSSB": 8,
-    "MPPSC": 8,
-    "HPSC": 9,
+    "RPSC": 9,
+    "RSSB": 9,
+    "MPPSC": 9,
+    "HPSC": 10,
     "HPPSC": 5,
     "Bihar Board Online": 7,
     "ESIC": 13,
