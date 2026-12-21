@@ -1,5 +1,5 @@
 {
-  "run_count": 272,
+  "run_count": 273,
   "site_fails": {
     "RPSC": 9,
     "RSSB": 9,
@@ -26,17 +26,17 @@
   "wp_pending": [
     {
       "site": "AIIMS Exams",
-      "title": "Notice No. 188/2026 regarding Date, Time & Venue for Departmental Assessment (Stage-II) for Fellowship Programme-Jan 2027 session",
-      "link": "https://rrpdocuments.aiimsexams.ac.in/1797669821095-734343635.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261219%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261219T133233Z&X-Amz-Expires=604800&X-Amz-Signature=690ada197e3adc97a6cc5ebd4c2e718cbede2c790e13dd39fe44f4c505b78c0d&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
-      "attempts": 0,
-      "added": 1797687187
-    },
-    {
-      "site": "AIIMS Exams",
       "title": "Notice No: 186/2026 Conduct of the Departmental Assessment (Stage-III) for the Ph.D. Programme January 2027 Session in Offline Mode (Physical Mode)",
       "link": "https://rrpdocuments.aiimsexams.ac.in/1797748466587-667320779.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261220%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261220T075445Z&X-Amz-Expires=604800&X-Amz-Signature=02291a3cde3676c984d9817caa8b2d0efdd848e2a9991d28fbf54d4dfabba3ac&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
       "attempts": 0,
       "added": 1797753449
+    },
+    {
+      "site": "SEBI",
+      "title": "Notice of sale for e-auction of immovable property of Chromatic India Ltd under Recovery Certificate no. 3747 of 2021",
+      "link": "https://www.sebi.gov.in/enforcement/auction-notice-under-recovery-proceedings/dec-2026/notice-of-sale-for-e-auction-of-immovable-property-of-chromatic-india-ltd-under-recovery-certificate-no-3747-of-2021_106377.html",
+      "attempts": 0,
+      "added": 1797833846
     }
   ]
 }
