@@ -1,5 +1,5 @@
 {
-  "run_count": 276,
+  "run_count": 277,
   "site_fails": {
     "RPSC": 9,
     "RSSB": 9,
@@ -30,6 +30,13 @@
       "link": "https://www.sebi.gov.in/enforcement/auction-notice-under-recovery-proceedings/dec-2026/notice-of-sale-for-e-auction-of-immovable-property-of-chromatic-india-ltd-under-recovery-certificate-no-3747-of-2021_106377.html",
       "attempts": 0,
       "added": 1797833846
+    },
+    {
+      "site": "AIIMS Exams",
+      "title": "Schedule of Descriptive Written Test (DWT) (Stage-III) Recruitment Examination for Scientists at AIIMS, New Delhi (RESA) 2026.",
+      "link": "https://rrpdocuments.aiimsexams.ac.in/1797920417347-947565601.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261222%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261222T103816Z&X-Amz-Expires=604800&X-Amz-Signature=a864314bcd3432dea5973de536b894901db2efffc402d12b88ad4dfd033b1103&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+      "attempts": 0,
+      "added": 1797936168
     }
   ]
 }
