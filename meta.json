@@ -1,5 +1,5 @@
 {
-  "run_count": 278,
+  "run_count": 279,
   "site_fails": {
     "RPSC": 9,
     "RSSB": 9,
@@ -24,13 +24,6 @@
     "SSC": 3
   },
   "wp_pending": [
-    {
-      "site": "SEBI",
-      "title": "Notice of sale for e-auction of immovable property of Chromatic India Ltd under Recovery Certificate no. 3747 of 2021",
-      "link": "https://www.sebi.gov.in/enforcement/auction-notice-under-recovery-proceedings/dec-2026/notice-of-sale-for-e-auction-of-immovable-property-of-chromatic-india-ltd-under-recovery-certificate-no-3747-of-2021_106377.html",
-      "attempts": 0,
-      "added": 1797833846
-    },
     {
       "site": "AIIMS Exams",
       "title": "Schedule of Descriptive Written Test (DWT) (Stage-III) Recruitment Examination for Scientists at AIIMS, New Delhi (RESA) 2026.",
