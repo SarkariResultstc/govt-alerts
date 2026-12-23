@@ -1,5 +1,5 @@
 {
-  "run_count": 281,
+  "run_count": 282,
   "site_fails": {
     "RPSC": 9,
     "RSSB": 9,
@@ -21,8 +21,8 @@
     "Indian Railways": 4,
     "IBPS": 3,
     "SSC": 3,
-    "UP Police Board (UPPBPB)": 1,
-    "FCI": 1
+    "BPSC": 1,
+    "BSSC": 1
   },
   "wp_pending": [
     {
@@ -31,6 +31,27 @@
       "link": "https://rrpdocuments.aiimsexams.ac.in/1797920417347-947565601.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261222%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261222T103816Z&X-Amz-Expires=604800&X-Amz-Signature=a864314bcd3432dea5973de536b894901db2efffc402d12b88ad4dfd033b1103&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
       "attempts": 0,
       "added": 1797936168
+    },
+    {
+      "site": "SEBI",
+      "title": "Notice of Completion of Recovery Certificate dated 22.12.2026 issued in RC No. 9324 of 2026 against Rushabh Shroff (PAN: ATZPS8741C)",
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-completion-of-recovery-certificate-dated-22-12-2026-issued-in-rc-no-9324-of-2026-against-rushabh-shroff-pan-atzps8741c-_106442.html",
+      "attempts": 0,
+      "added": 1798043518
+    },
+    {
+      "site": "UPPSC",
+      "title": "NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. JUD..",
+      "link": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXqjKI7cUxzE",
+      "attempts": 0,
+      "added": 1798043518
+    },
+    {
+      "site": "UPPSC",
+      "title": "08 Jan 2027 NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. JUDICIAL SERVICE CIVIL JUDGE (JUNIOR DIVISION) EXAMINATION-2026",
+      "link": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYded7A36E6G0R",
+      "attempts": 0,
+      "added": 1798043518
     }
   ]
 }
