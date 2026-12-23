@@ -1,5 +1,5 @@
 {
-  "run_count": 280,
+  "run_count": 281,
   "site_fails": {
     "RPSC": 9,
     "RSSB": 9,
@@ -20,7 +20,9 @@
     "DRDO": 11,
     "Indian Railways": 4,
     "IBPS": 3,
-    "SSC": 3
+    "SSC": 3,
+    "UP Police Board (UPPBPB)": 1,
+    "FCI": 1
   },
   "wp_pending": [
     {
