@@ -1,5 +1,5 @@
 {
-  "run_count": 284,
+  "run_count": 285,
   "site_fails": {
     "RPSC": 9,
     "RSSB": 9,
@@ -43,6 +43,13 @@
       "link": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYded7A36E6G0R",
       "attempts": 0,
       "added": 1798043518
+    },
+    {
+      "site": "AIIMS Exams",
+      "title": "Notice No-173/2026: Regarding time, date & Venue for the Departmental Assessment (Stage-III) in offline (Physical mode) for the Ph.D. Programme, January 2027 Session",
+      "link": "https://rrpdocuments.aiimsexams.ac.in/1798093989792-797826863.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWEGMSS4MD%2F20261224%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261224T075054Z&X-Amz-Expires=604800&X-Amz-Signature=44027747efa54f63c3521ae9c5820559af4c8ba69f9d0204471bc2f5366a75d6&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+      "attempts": 0,
+      "added": 1798098851
     }
   ]
 }
