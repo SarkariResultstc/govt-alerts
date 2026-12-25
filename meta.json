@@ -1,5 +1,5 @@
 {
-  "run_count": 288,
+  "run_count": 289,
   "site_fails": {
     "RPSC": 9,
     "RSSB": 9,
@@ -20,30 +20,10 @@
     "DRDO": 11,
     "Indian Railways": 4,
     "IBPS": 3,
-    "SSC": 3
+    "SSC": 3,
+    "LIC India": 1
   },
   "wp_pending": [
-    {
-      "site": "SEBI",
-      "title": "Notice of Completion of Recovery Certificate dated 22.12.2026 issued in RC No. 9324 of 2026 against Rushabh Shroff (PAN: ATZPS8741C)",
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-completion-of-recovery-certificate-dated-22-12-2026-issued-in-rc-no-9324-of-2026-against-rushabh-shroff-pan-atzps8741c-_106442.html",
-      "attempts": 0,
-      "added": 1798043518
-    },
-    {
-      "site": "UPPSC",
-      "title": "NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. JUD..",
-      "link": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXqjKI7cUxzE",
-      "attempts": 0,
-      "added": 1798043518
-    },
-    {
-      "site": "UPPSC",
-      "title": "08 Jan 2027 NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. JUDICIAL SERVICE CIVIL JUDGE (JUNIOR DIVISION) EXAMINATION-2026",
-      "link": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYded7A36E6G0R",
-      "attempts": 0,
-      "added": 1798043518
-    },
     {
       "site": "AIIMS Exams",
       "title": "Notice No-173/2026: Regarding time, date & Venue for the Departmental Assessment (Stage-III) in offline (Physical mode) for the Ph.D. Programme, January 2027 Session",
