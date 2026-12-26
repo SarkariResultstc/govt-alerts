@@ -1,5 +1,5 @@
 {
-  "run_count": 292,
+  "run_count": 293,
   "site_fails": {
     "RPSC": 9,
     "RSSB": 9,
@@ -23,27 +23,6 @@
     "SSC": 3
   },
   "wp_pending": [
-    {
-      "site": "AIIMS Exams",
-      "title": "Notice No-191/2026: Regarding time, date & Venue for the Departmental Assessment (Stage-III) in offline (Physical mode) for the Ph.D. Programme, January 2027 Session",
-      "link": "https://rrpdocuments.aiimsexams.ac.in/1798110580879-240103096.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWEGMSS4MD%2F20261224%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261224T150852Z&X-Amz-Expires=604800&X-Amz-Signature=1ce1f0b47ae543624bf7d6bb55553191f24a4b31730e371e9c869fb34945a6c5&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
-      "attempts": 0,
-      "added": 1798125132
-    },
-    {
-      "site": "UPPSC",
-      "title": "24 Jan 2027 RESULT OF ADVT. NO. D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY), ASSISTANT PROFESSOR ANESTHESIOLOGY, S-08/45",
-      "link": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdVM8EvZkNeAb",
-      "attempts": 0,
-      "added": 1798125132
-    },
-    {
-      "site": "SEBI",
-      "title": "Consultation paper on draft circular on extension of automated trading window closure to all UPSI specified under SEBI PIT Regulations, 2015.",
-      "link": "https://www.sebi.gov.in/reports-and-statistics/reports/dec-2026/consultation-paper-on-draft-circular-on-extension-of-automated-trading-window-closure-to-all-upsi-specified-under-sebi-pit-regulations-2015-_106488.html",
-      "attempts": 0,
-      "added": 1798125132
-    },
     {
       "site": "UPPSC",
       "title": "24 Jan 2027 General Notice - Corrigendum",
