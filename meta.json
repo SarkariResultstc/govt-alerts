@@ -1,5 +1,5 @@
 {
-  "run_count": 298,
+  "run_count": 299,
   "site_fails": {
     "RPSC": 9,
     "RSSB": 9,
@@ -22,13 +22,5 @@
     "IBPS": 3,
     "SSC": 3
   },
-  "wp_pending": [
-    {
-      "site": "UPPSC",
-      "title": "24 Jan 2027 General Notice - Corrigendum",
-      "link": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdWW7gZ/tLptc",
-      "attempts": 0,
-      "added": 1798229012
-    }
-  ]
+  "wp_pending": []
 }
