@@ -1,5 +1,5 @@
 {
-  "run_count": 306,
+  "run_count": 307,
   "site_fails": {
     "RPSC": 9,
     "RSSB": 9,
@@ -20,8 +20,15 @@
     "DRDO": 11,
     "Indian Railways": 4,
     "IBPS": 3,
-    "SSC": 3,
-    "LIC India": 1
+    "SSC": 3
   },
-  "wp_pending": []
+  "wp_pending": [
+    {
+      "site": "BPSC",
+      "title": "Important Notices: Updated Examination Dates for Advt. No. 15/2026 -TRE 4.0 and Advt. No. 16/2026 AEDO",
+      "link": "https://bpsc.bihar.gov.in/wp-content/uploads/2025/06/Calendar-AEDO-TRE_4.pdf",
+      "attempts": 0,
+      "added": 1798562491
+    }
+  ]
 }
