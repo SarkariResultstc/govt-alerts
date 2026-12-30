@@ -1,5 +1,5 @@
 {
-  "run_count": 310,
+  "run_count": 311,
   "site_fails": {
     "RPSC": 10,
     "RSSB": 10,
@@ -56,6 +56,20 @@
       "link": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
       "attempts": 0,
       "added": 1798625293
+    },
+    {
+      "site": "SEBI",
+      "title": "Notice of Attachment of Bank Accounts issued against Naresh Mitta (PAN:AOVPM1682H) under RC No. 9332 of 2026 drawn in the matter of Shares Bazaar Pvt Ltd.- Research Analyst",
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-accounts-issued-against-naresh-mitta-pan-aovpm1682h-under-rc-no-9332-of-2026-drawn-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst_106540.html",
+      "attempts": 0,
+      "added": 1798651804
+    },
+    {
+      "site": "SEBI",
+      "title": "Notice of Attachment of Demat Accounts and Mutual Fund Folios issued against Naresh Mitta (PAN:AOVPM1682H) under RC No. 9332 of 2026 drawn in the matter of Shares Bazaar Pvt Ltd.- Research Analyst",
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-accounts-and-mutual-fund-folios-issued-against-naresh-mitta-pan-aovpm1682h-under-rc-no-9332-of-2026-drawn-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst_106542.html",
+      "attempts": 0,
+      "added": 1798651804
     }
   ]
 }
