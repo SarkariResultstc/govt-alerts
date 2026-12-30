@@ -1,9 +1,9 @@
 {
-  "run_count": 309,
+  "run_count": 310,
   "site_fails": {
-    "RPSC": 9,
-    "RSSB": 9,
-    "MPPSC": 9,
+    "RPSC": 10,
+    "RSSB": 10,
+    "MPPSC": 10,
     "HPSC": 10,
     "HPPSC": 5,
     "Bihar Board Online": 7,
@@ -18,8 +18,7 @@
     "BPSSC (Bihar Police SI)": 6,
     "NTA Notice Board Archive": 13,
     "DRDO": 11,
-    "Indian Railways": 4,
-    "IBPS": 3,
+    "Indian Railways": 5,
     "SSC": 3
   },
   "wp_pending": [
@@ -29,6 +28,34 @@
       "link": "https://bpsc.bihar.gov.in/wp-content/uploads/2025/06/Calendar-AEDO-TRE_4.pdf",
       "attempts": 0,
       "added": 1798562491
+    },
+    {
+      "site": "IBPS",
+      "title": "Corrigendum dated 24.12.2026 in connection with CRP-PO/MTs-XVI",
+      "link": "https://www.ibps.in/index.php/management-trainees-xvi/",
+      "attempts": 0,
+      "added": 1798625293
+    },
+    {
+      "site": "IBPS",
+      "title": "Corrigendum dated 24.12.2026 in connection with CRP-SPL-XVI",
+      "link": "https://www.ibps.in/index.php/specialist-officers-xvi/",
+      "attempts": 0,
+      "added": 1798625293
+    },
+    {
+      "site": "IBPS",
+      "title": "Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI",
+      "link": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
+      "attempts": 0,
+      "added": 1798625293
+    },
+    {
+      "site": "IBPS",
+      "title": "Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI",
+      "link": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
+      "attempts": 0,
+      "added": 1798625293
     }
   ]
 }
