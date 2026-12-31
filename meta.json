@@ -1,5 +1,5 @@
 {
-  "run_count": 313,
+  "run_count": 314,
   "site_fails": {
     "RPSC": 10,
     "RSSB": 10,
@@ -22,13 +22,6 @@
     "SSC": 3
   },
   "wp_pending": [
-    {
-      "site": "BPSC",
-      "title": "Important Notices: Updated Examination Dates for Advt. No. 15/2026 -TRE 4.0 and Advt. No. 16/2026 AEDO",
-      "link": "https://bpsc.bihar.gov.in/wp-content/uploads/2025/06/Calendar-AEDO-TRE_4.pdf",
-      "attempts": 0,
-      "added": 1798562491
-    },
     {
       "site": "IBPS",
       "title": "Corrigendum dated 24.12.2026 in connection with CRP-PO/MTs-XVI",
@@ -70,6 +63,34 @@
       "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-accounts-and-mutual-fund-folios-issued-against-naresh-mitta-pan-aovpm1682h-under-rc-no-9332-of-2026-drawn-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst_106542.html",
       "attempts": 0,
       "added": 1798651804
+    },
+    {
+      "site": "IBPS",
+      "title": "NABFID Recruitment of Officers (Senior Analyst Grade) On Full Term (Regular Basis) Registration From 31-Dec-2026",
+      "link": "https://ibpsreg.ibps.in/nabsagnov26/",
+      "attempts": 0,
+      "added": 1798713865
+    },
+    {
+      "site": "IBPS",
+      "title": "NABFID Recruitment of Officers (Senior Analyst Grade) on Fixed Term Basis (On Contract) Registration From 31-Dec-2026",
+      "link": "https://ibpsreg.ibps.in/naboftnov26/",
+      "attempts": 0,
+      "added": 1798713865
+    },
+    {
+      "site": "IBPS",
+      "title": "OICL Recruitment of 596 Administrative Officers (Scale-I) Registration From 29-Dec-2026",
+      "link": "https://ibpsreg.ibps.in/oiclaoapr26/",
+      "attempts": 0,
+      "added": 1798713865
+    },
+    {
+      "site": "IBPS",
+      "title": "UIICL Recruitment of Assistant Registration From 26-Dec-2026",
+      "link": "https://ibpsreg.ibps.in/uiiclajul26/",
+      "attempts": 0,
+      "added": 1798713865
     }
   ]
 }
