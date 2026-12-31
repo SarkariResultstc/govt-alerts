@@ -1,5 +1,5 @@
 {
-  "run_count": 315,
+  "run_count": 316,
   "site_fails": {
     "RPSC": 10,
     "RSSB": 10,
@@ -22,34 +22,6 @@
     "SSC": 3
   },
   "wp_pending": [
-    {
-      "site": "IBPS",
-      "title": "Corrigendum dated 24.12.2026 in connection with CRP-PO/MTs-XVI",
-      "link": "https://www.ibps.in/index.php/management-trainees-xvi/",
-      "attempts": 0,
-      "added": 1798625293
-    },
-    {
-      "site": "IBPS",
-      "title": "Corrigendum dated 24.12.2026 in connection with CRP-SPL-XVI",
-      "link": "https://www.ibps.in/index.php/specialist-officers-xvi/",
-      "attempts": 0,
-      "added": 1798625293
-    },
-    {
-      "site": "IBPS",
-      "title": "Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI",
-      "link": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
-      "attempts": 0,
-      "added": 1798625293
-    },
-    {
-      "site": "IBPS",
-      "title": "Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI",
-      "link": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
-      "attempts": 0,
-      "added": 1798625293
-    },
     {
       "site": "SEBI",
       "title": "Notice of Attachment of Bank Accounts issued against Naresh Mitta (PAN:AOVPM1682H) under RC No. 9332 of 2026 drawn in the matter of Shares Bazaar Pvt Ltd.- Research Analyst",
@@ -91,6 +63,34 @@
       "link": "https://ibpsreg.ibps.in/uiiclajul26/",
       "attempts": 0,
       "added": 1798713865
+    },
+    {
+      "site": "RBI",
+      "title": "Notifications, Centralized Digital Repository of Legacy FC - GPR filings in FIRMS Portal , December 31, 2026",
+      "link": "https://rbi.org.in/notifications/centralized-digital-repository-legacy-fc-gpr-filings-firms-portal-645726",
+      "attempts": 0,
+      "added": 1798760208
+    },
+    {
+      "site": "RBI",
+      "title": "Press Releases, Result: Conversion/Switch Auction of State Government Securities , December 31, 2026",
+      "link": "https://rbi.org.in/press-releases/result-conversionswitch-auction-state-government-securities-645749",
+      "attempts": 0,
+      "added": 1798760208
+    },
+    {
+      "site": "RBI",
+      "title": "Press Releases, Lending and Deposit Rates of Scheduled Commercial Banks – December 2026 , December 31, 2026",
+      "link": "https://rbi.org.in/press-releases/lending-and-deposit-rates-scheduled-commercial-banks-december-2026-645746",
+      "attempts": 0,
+      "added": 1798760208
+    },
+    {
+      "site": "RBI",
+      "title": "Press Releases, Monthly Data on India’s International Trade in Services for the Month of November 2026 , December 31, 2026",
+      "link": "https://rbi.org.in/press-releases/monthly-data-indias-international-trade-services-month-november-2026-645745",
+      "attempts": 0,
+      "added": 1798760208
     }
   ]
 }
