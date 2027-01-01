@@ -1,5 +1,5 @@
 {
-  "run_count": 317,
+  "run_count": 318,
   "site_fails": {
     "RPSC": 10,
     "RSSB": 10,
@@ -19,24 +19,9 @@
     "NTA Notice Board Archive": 13,
     "DRDO": 11,
     "Indian Railways": 5,
-    "SSC": 3,
-    "SBI Careers": 1
+    "SSC": 3
   },
   "wp_pending": [
-    {
-      "site": "SEBI",
-      "title": "Notice of Attachment of Bank Accounts issued against Naresh Mitta (PAN:AOVPM1682H) under RC No. 9332 of 2026 drawn in the matter of Shares Bazaar Pvt Ltd.- Research Analyst",
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-accounts-issued-against-naresh-mitta-pan-aovpm1682h-under-rc-no-9332-of-2026-drawn-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst_106540.html",
-      "attempts": 0,
-      "added": 1798651804
-    },
-    {
-      "site": "SEBI",
-      "title": "Notice of Attachment of Demat Accounts and Mutual Fund Folios issued against Naresh Mitta (PAN:AOVPM1682H) under RC No. 9332 of 2026 drawn in the matter of Shares Bazaar Pvt Ltd.- Research Analyst",
-      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-accounts-and-mutual-fund-folios-issued-against-naresh-mitta-pan-aovpm1682h-under-rc-no-9332-of-2026-drawn-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst_106542.html",
-      "attempts": 0,
-      "added": 1798651804
-    },
     {
       "site": "IBPS",
       "title": "NABFID Recruitment of Officers (Senior Analyst Grade) On Full Term (Regular Basis) Registration From 31-Dec-2026",
@@ -120,6 +105,41 @@
       "link": "https://rbi.org.in/press-releases/reserve-bank-india-imposes-monetary-penalty-beed-district-central-co-operative-bank-ltd-maharashtra-645740",
       "attempts": 0,
       "added": 1798776053
+    },
+    {
+      "site": "RBI",
+      "title": "Press Releases, Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract , January 01, 2027",
+      "link": "https://rbi.org.in/press-releases/reserve-bank-india-bulletin-weekly-statistical-supplement-extract-645771",
+      "attempts": 0,
+      "added": 1798805761
+    },
+    {
+      "site": "RBI",
+      "title": "Press Releases, RBI appoints Smt. Reeny Ajith as new Executive Director , January 01, 2027",
+      "link": "https://rbi.org.in/press-releases/rbi-appoints-smt-reeny-ajith-new-executive-director-645774",
+      "attempts": 0,
+      "added": 1798805761
+    },
+    {
+      "site": "RBI",
+      "title": "Press Releases, Reserve Bank of India Launches Four Key Digital Initiatives , January 01, 2027",
+      "link": "https://rbi.org.in/press-releases/reserve-bank-india-launches-four-key-digital-initiatives-645779",
+      "attempts": 0,
+      "added": 1798805761
+    },
+    {
+      "site": "RBI",
+      "title": "Press Releases, Data on Forex inflows via FCNR ( B ) Deposits, External Commercial Borrowings ( ECBs ) and Overseas Foreign Currency Borrowings ( OFCBs ) under Reserve Bank’s Swap facility , January 01, 2027",
+      "link": "https://rbi.org.in/press-releases/data-forex-inflows-fcnrb-deposits-external-commercial-borrowings-ecbs-and-overseas-foreign-currency-borrowings-ofcbs-under-reserve-banks-swap-facility-645770",
+      "attempts": 0,
+      "added": 1798805761
+    },
+    {
+      "site": "SEBI",
+      "title": "Notice of Attachment of Demat Accounts with AP No. 15944 issued under RC No. 9335 of 2026 drawn against-- Shares Bazaar Private Limited (ABECS9026N) [Defaulter] in the matter of- Shares Bazaar Pvt. Ltd.- Research Analyst",
+      "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-accounts-with-ap-no-15944-issued-under-rc-no-9335-of-2026-drawn-against-shares-bazaar-private-limited-abecs9026n-defaulter-in-the-matter-of-shares-bazaar-pvt-lt-_106593.html",
+      "attempts": 0,
+      "added": 1798805761
     }
   ]
 }

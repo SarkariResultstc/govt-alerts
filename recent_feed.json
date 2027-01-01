@@ -1,35 +1,5 @@
 [
   {
-    "site": "AIIMS Exams",
-    "title": "Notice No: 186/2026 Conduct of the Departmental Assessment (Stage-III) for the Ph.D. Programme January 2027 Session in Offline Mode (Physical Mode)",
-    "link": "https://rrpdocuments.aiimsexams.ac.in/1797748466587-667320779.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261220%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261220T075445Z&X-Amz-Expires=604800&X-Amz-Signature=02291a3cde3676c984d9817caa8b2d0efdd848e2a9991d28fbf54d4dfabba3ac&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
-    "time_utc": "2026-12-20T07:57:06.258661+00:00"
-  },
-  {
-    "site": "SEBI",
-    "title": "Notice of sale for e-auction of immovable property of Chromatic India Ltd under Recovery Certificate no. 3747 of 2021",
-    "link": "https://www.sebi.gov.in/enforcement/auction-notice-under-recovery-proceedings/dec-2026/notice-of-sale-for-e-auction-of-immovable-property-of-chromatic-india-ltd-under-recovery-certificate-no-3747-of-2021_106377.html",
-    "time_utc": "2026-12-21T06:16:34.282434+00:00"
-  },
-  {
-    "site": "AIIMS Exams",
-    "title": "Schedule of Descriptive Written Test (DWT) (Stage-III) Recruitment Examination for Scientists at AIIMS, New Delhi (RESA) 2026.",
-    "link": "https://rrpdocuments.aiimsexams.ac.in/1797920417347-947565601.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261222%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261222T103816Z&X-Amz-Expires=604800&X-Amz-Signature=a864314bcd3432dea5973de536b894901db2efffc402d12b88ad4dfd033b1103&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
-    "time_utc": "2026-12-22T10:42:06.695801+00:00"
-  },
-  {
-    "site": "SEBI",
-    "title": "Notice of Completion of Recovery Certificate dated 22.12.2026 issued in RC No. 9324 of 2026 against Rushabh Shroff (PAN: ATZPS8741C)",
-    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-completion-of-recovery-certificate-dated-22-12-2026-issued-in-rc-no-9324-of-2026-against-rushabh-shroff-pan-atzps8741c-_106442.html",
-    "time_utc": "2026-12-23T16:30:03.065314+00:00"
-  },
-  {
-    "site": "UPPSC",
-    "title": "NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. JUD..",
-    "link": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXqjKI7cUxzE",
-    "time_utc": "2026-12-23T16:30:50.016326+00:00"
-  },
-  {
     "site": "UPPSC",
     "title": "08 Jan 2027 NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. JUDICIAL SERVICE CIVIL JUDGE (JUNIOR DIVISION) EXAMINATION-2026",
     "link": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYded7A36E6G0R",
@@ -178,5 +148,35 @@
     "title": "Press Releases, Reserve Bank of India imposes monetary penalty on&nbsp;Beed District Central Co-operative Bank Ltd., Maharashtra , December 31, 2026",
     "link": "https://rbi.org.in/press-releases/reserve-bank-india-imposes-monetary-penalty-beed-district-central-co-operative-bank-ltd-maharashtra-645740",
     "time_utc": "2027-01-01T03:59:47.906431+00:00"
+  },
+  {
+    "site": "RBI",
+    "title": "Press Releases, Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract , January 01, 2027",
+    "link": "https://rbi.org.in/press-releases/reserve-bank-india-bulletin-weekly-statistical-supplement-extract-645771",
+    "time_utc": "2027-01-01T12:14:52.598568+00:00"
+  },
+  {
+    "site": "RBI",
+    "title": "Press Releases, RBI appoints Smt. Reeny Ajith as new Executive Director , January 01, 2027",
+    "link": "https://rbi.org.in/press-releases/rbi-appoints-smt-reeny-ajith-new-executive-director-645774",
+    "time_utc": "2027-01-01T12:14:53.082490+00:00"
+  },
+  {
+    "site": "RBI",
+    "title": "Press Releases, Reserve Bank of India Launches Four Key Digital Initiatives , January 01, 2027",
+    "link": "https://rbi.org.in/press-releases/reserve-bank-india-launches-four-key-digital-initiatives-645779",
+    "time_utc": "2027-01-01T12:14:53.576762+00:00"
+  },
+  {
+    "site": "RBI",
+    "title": "Press Releases, Data on Forex inflows via FCNR ( B ) Deposits, External Commercial Borrowings ( ECBs ) and Overseas Foreign Currency Borrowings ( OFCBs ) under Reserve Bank’s Swap facility , January 01, 2027",
+    "link": "https://rbi.org.in/press-releases/data-forex-inflows-fcnrb-deposits-external-commercial-borrowings-ecbs-and-overseas-foreign-currency-borrowings-ofcbs-under-reserve-banks-swap-facility-645770",
+    "time_utc": "2027-01-01T12:14:54.103469+00:00"
+  },
+  {
+    "site": "SEBI",
+    "title": "Notice of Attachment of Demat Accounts with AP No. 15944 issued under RC No. 9335 of 2026 drawn against-- Shares Bazaar Private Limited (ABECS9026N) [Defaulter] in the matter of- Shares Bazaar Pvt. Ltd.- Research Analyst",
+    "link": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-accounts-with-ap-no-15944-issued-under-rc-no-9335-of-2026-drawn-against-shares-bazaar-private-limited-abecs9026n-defaulter-in-the-matter-of-shares-bazaar-pvt-lt-_106593.html",
+    "time_utc": "2027-01-01T12:15:02.795492+00:00"
   }
 ]
