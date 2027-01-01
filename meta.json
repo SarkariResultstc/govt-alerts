@@ -1,5 +1,5 @@
 {
-  "run_count": 316,
+  "run_count": 317,
   "site_fails": {
     "RPSC": 10,
     "RSSB": 10,
@@ -19,7 +19,8 @@
     "NTA Notice Board Archive": 13,
     "DRDO": 11,
     "Indian Railways": 5,
-    "SSC": 3
+    "SSC": 3,
+    "SBI Careers": 1
   },
   "wp_pending": [
     {
@@ -91,6 +92,34 @@
       "link": "https://rbi.org.in/press-releases/monthly-data-indias-international-trade-services-month-november-2026-645745",
       "attempts": 0,
       "added": 1798760208
+    },
+    {
+      "site": "RBI",
+      "title": "Notifications, Centralized Digital Repository of Legacy FC-GPR filings in FIRMS Portal , December 31, 2026",
+      "link": "https://rbi.org.in/notifications/centralized-digital-repository-legacy-fc-gpr-filings-firms-portal-645726",
+      "attempts": 0,
+      "added": 1798776053
+    },
+    {
+      "site": "RBI",
+      "title": "Press Releases, Final redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for final redemption of SGB 2018-19 Series-IV due on January 01, 2027 , December 31, 2026",
+      "link": "https://rbi.org.in/press-releases/final-redemption-under-sovereign-gold-bond-sgb-scheme-redemption-price-final-redemption-sgb-2018-19-series-iv-due-january-01-2027-645739",
+      "attempts": 0,
+      "added": 1798776053
+    },
+    {
+      "site": "RBI",
+      "title": "Press Releases, Review of Ways and Means Advances to State Governments , December 31, 2026",
+      "link": "https://rbi.org.in/press-releases/review-ways-and-means-advances-state-governments-645757",
+      "attempts": 0,
+      "added": 1798776053
+    },
+    {
+      "site": "RBI",
+      "title": "Press Releases, Reserve Bank of India imposes monetary penalty on&nbsp;Beed District Central Co-operative Bank Ltd., Maharashtra , December 31, 2026",
+      "link": "https://rbi.org.in/press-releases/reserve-bank-india-imposes-monetary-penalty-beed-district-central-co-operative-bank-ltd-maharashtra-645740",
+      "attempts": 0,
+      "added": 1798776053
     }
   ]
 }
