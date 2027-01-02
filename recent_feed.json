@@ -1,24 +1,6 @@
 [
   {
     "site": "IBPS",
-    "title": "Corrigendum dated 24.12.2026 in connection with CRP-PO/MTs-XVI",
-    "link": "https://www.ibps.in/index.php/management-trainees-xvi/",
-    "time_utc": "2026-12-30T10:01:12.452181+00:00"
-  },
-  {
-    "site": "IBPS",
-    "title": "Corrigendum dated 24.12.2026 in connection with CRP-SPL-XVI",
-    "link": "https://www.ibps.in/index.php/specialist-officers-xvi/",
-    "time_utc": "2026-12-30T10:01:13.121461+00:00"
-  },
-  {
-    "site": "IBPS",
-    "title": "Corrigendum dated 23.12.2026 in connection with CRP-CSA-XVI",
-    "link": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
-    "time_utc": "2026-12-30T10:01:13.786277+00:00"
-  },
-  {
-    "site": "IBPS",
     "title": "Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI",
     "link": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
     "time_utc": "2026-12-30T10:01:14.444369+00:00"
@@ -178,5 +160,23 @@
     "title": "Press Releases, Government Stock - Auction Results: Cut - off , January 01, 2027",
     "link": "https://rbi.org.in/press-releases/government-stock-auction-results-cut-645790",
     "time_utc": "2027-01-02T00:58:58.034453+00:00"
+  },
+  {
+    "site": "RBI",
+    "title": "Press Releases, AUCTION OF STATE GOVERNMENT SECURITIES , January 01, 2027",
+    "link": "https://rbi.org.in/press-releases/auction-state-government-securities-645808",
+    "time_utc": "2027-01-02T14:44:16.271628+00:00"
+  },
+  {
+    "site": "RBI",
+    "title": "Press Releases, Reserve Bank of India imposes monetary penalty on The Karnataka Bank Limited , January 01, 2027",
+    "link": "https://rbi.org.in/press-releases/reserve-bank-india-imposes-monetary-penalty-karnataka-bank-limited-645821",
+    "time_utc": "2027-01-02T14:44:16.918045+00:00"
+  },
+  {
+    "site": "RBI",
+    "title": "Press Releases, Processing of Applications Received Under the Citizen’s Charter - Status as on December 31, 2026 , January 01, 2027",
+    "link": "https://rbi.org.in/press-releases/processing-applications-received-under-citizens-charter-status-december-31-2026-645803",
+    "time_utc": "2027-01-02T14:44:17.495968+00:00"
   }
 ]

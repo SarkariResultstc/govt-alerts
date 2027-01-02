@@ -1,5 +1,5 @@
 {
-  "run_count": 321,
+  "run_count": 322,
   "site_fails": {
     "RPSC": 10,
     "RSSB": 10,
@@ -22,34 +22,6 @@
     "SSC": 3
   },
   "wp_pending": [
-    {
-      "site": "RBI",
-      "title": "Notifications, Centralized Digital Repository of Legacy FC - GPR filings in FIRMS Portal , December 31, 2026",
-      "link": "https://rbi.org.in/notifications/centralized-digital-repository-legacy-fc-gpr-filings-firms-portal-645726",
-      "attempts": 0,
-      "added": 1798760208
-    },
-    {
-      "site": "RBI",
-      "title": "Press Releases, Result: Conversion/Switch Auction of State Government Securities , December 31, 2026",
-      "link": "https://rbi.org.in/press-releases/result-conversionswitch-auction-state-government-securities-645749",
-      "attempts": 0,
-      "added": 1798760208
-    },
-    {
-      "site": "RBI",
-      "title": "Press Releases, Lending and Deposit Rates of Scheduled Commercial Banks – December 2026 , December 31, 2026",
-      "link": "https://rbi.org.in/press-releases/lending-and-deposit-rates-scheduled-commercial-banks-december-2026-645746",
-      "attempts": 0,
-      "added": 1798760208
-    },
-    {
-      "site": "RBI",
-      "title": "Press Releases, Monthly Data on India’s International Trade in Services for the Month of November 2026 , December 31, 2026",
-      "link": "https://rbi.org.in/press-releases/monthly-data-indias-international-trade-services-month-november-2026-645745",
-      "attempts": 0,
-      "added": 1798760208
-    },
     {
       "site": "RBI",
       "title": "Notifications, Centralized Digital Repository of Legacy FC-GPR filings in FIRMS Portal , December 31, 2026",
@@ -161,6 +133,27 @@
       "link": "https://rbi.org.in/press-releases/government-stock-auction-results-cut-645790",
       "attempts": 0,
       "added": 1798852084
+    },
+    {
+      "site": "RBI",
+      "title": "Press Releases, AUCTION OF STATE GOVERNMENT SECURITIES , January 01, 2027",
+      "link": "https://rbi.org.in/press-releases/auction-state-government-securities-645808",
+      "attempts": 0,
+      "added": 1798901134
+    },
+    {
+      "site": "RBI",
+      "title": "Press Releases, Reserve Bank of India imposes monetary penalty on The Karnataka Bank Limited , January 01, 2027",
+      "link": "https://rbi.org.in/press-releases/reserve-bank-india-imposes-monetary-penalty-karnataka-bank-limited-645821",
+      "attempts": 0,
+      "added": 1798901134
+    },
+    {
+      "site": "RBI",
+      "title": "Press Releases, Processing of Applications Received Under the Citizen’s Charter - Status as on December 31, 2026 , January 01, 2027",
+      "link": "https://rbi.org.in/press-releases/processing-applications-received-under-citizens-charter-status-december-31-2026-645803",
+      "attempts": 0,
+      "added": 1798901134
     }
   ]
 }
