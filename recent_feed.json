@@ -1,17 +1,5 @@
 [
   {
-    "site": "UPPSC",
-    "title": "24 Jan 2027 General Notice - Corrigendum",
-    "link": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdWW7gZ/tLptc",
-    "time_utc": "2026-12-25T20:02:20.776839+00:00"
-  },
-  {
-    "site": "BPSC",
-    "title": "Important Notices: Updated Examination Dates for Advt. No. 15/2026 -TRE 4.0 and Advt. No. 16/2026 AEDO",
-    "link": "https://bpsc.bihar.gov.in/wp-content/uploads/2025/06/Calendar-AEDO-TRE_4.pdf",
-    "time_utc": "2026-12-29T16:40:08.979616+00:00"
-  },
-  {
     "site": "IBPS",
     "title": "Corrigendum dated 24.12.2026 in connection with CRP-PO/MTs-XVI",
     "link": "https://www.ibps.in/index.php/management-trainees-xvi/",
@@ -178,5 +166,17 @@
     "title": "01 Feb 2027 RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) / ASSISTANT PROFESSOR GENERAL SURGERY, S-08/56...",
     "link": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagniDokPPNHWOKnAAF/ocbLu",
     "time_utc": "2027-01-01T19:54:23.324304+00:00"
+  },
+  {
+    "site": "RBI",
+    "title": "Press Releases, Rate of Interest on Floating Rate Savings Bond, 2020 ( Taxable ) – FRSB 2020 ( T ) for the Period January 01, 2027 – June 30, 2027 , January 01, 2027",
+    "link": "https://rbi.org.in/press-releases/rate-interest-floating-rate-savings-bond-2020-taxable-frsb-2020t-period-january-01-2027-june-30-2027-645781",
+    "time_utc": "2027-01-02T00:58:57.352176+00:00"
+  },
+  {
+    "site": "RBI",
+    "title": "Press Releases, Government Stock - Auction Results: Cut - off , January 01, 2027",
+    "link": "https://rbi.org.in/press-releases/government-stock-auction-results-cut-645790",
+    "time_utc": "2027-01-02T00:58:58.034453+00:00"
   }
 ]

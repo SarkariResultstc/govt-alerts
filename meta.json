@@ -1,57 +1,28 @@
 {
-  "run_count": 319,
+  "run_count": 320,
   "site_fails": {
     "RPSC": 10,
     "RSSB": 10,
     "MPPSC": 10,
     "HPSC": 10,
     "HPPSC": 5,
-    "Bihar Board Online": 7,
-    "ESIC": 14,
-    "EPFO": 12,
-    "GPAT": 18,
-    "ICAR NTA": 20,
-    "UPSSSC": 21,
+    "Bihar Board Online": 8,
+    "ESIC": 15,
+    "EPFO": 13,
+    "GPAT": 19,
+    "ICAR NTA": 21,
+    "UPSSSC": 22,
     "UP Board Results": 15,
     "UP Scholarship": 15,
     "CSBC (Bihar Police Constable)": 16,
     "BPSSC (Bihar Police SI)": 6,
-    "NTA Notice Board Archive": 13,
-    "DRDO": 11,
+    "NTA Notice Board Archive": 14,
+    "DRDO": 12,
     "Indian Railways": 5,
     "SSC": 3,
-    "BSSC": 1,
     "BPSC": 1
   },
   "wp_pending": [
-    {
-      "site": "IBPS",
-      "title": "NABFID Recruitment of Officers (Senior Analyst Grade) On Full Term (Regular Basis) Registration From 31-Dec-2026",
-      "link": "https://ibpsreg.ibps.in/nabsagnov26/",
-      "attempts": 0,
-      "added": 1798713865
-    },
-    {
-      "site": "IBPS",
-      "title": "NABFID Recruitment of Officers (Senior Analyst Grade) on Fixed Term Basis (On Contract) Registration From 31-Dec-2026",
-      "link": "https://ibpsreg.ibps.in/naboftnov26/",
-      "attempts": 0,
-      "added": 1798713865
-    },
-    {
-      "site": "IBPS",
-      "title": "OICL Recruitment of 596 Administrative Officers (Scale-I) Registration From 29-Dec-2026",
-      "link": "https://ibpsreg.ibps.in/oiclaoapr26/",
-      "attempts": 0,
-      "added": 1798713865
-    },
-    {
-      "site": "IBPS",
-      "title": "UIICL Recruitment of Assistant Registration From 26-Dec-2026",
-      "link": "https://ibpsreg.ibps.in/uiiclajul26/",
-      "attempts": 0,
-      "added": 1798713865
-    },
     {
       "site": "RBI",
       "title": "Notifications, Centralized Digital Repository of Legacy FC - GPR filings in FIRMS Portal , December 31, 2026",
@@ -177,6 +148,20 @@
       "link": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagniDokPPNHWOKnAAF/ocbLu",
       "attempts": 0,
       "added": 1798833283
+    },
+    {
+      "site": "RBI",
+      "title": "Press Releases, Rate of Interest on Floating Rate Savings Bond, 2020 ( Taxable ) – FRSB 2020 ( T ) for the Period January 01, 2027 – June 30, 2027 , January 01, 2027",
+      "link": "https://rbi.org.in/press-releases/rate-interest-floating-rate-savings-bond-2020-taxable-frsb-2020t-period-january-01-2027-june-30-2027-645781",
+      "attempts": 0,
+      "added": 1798852084
+    },
+    {
+      "site": "RBI",
+      "title": "Press Releases, Government Stock - Auction Results: Cut - off , January 01, 2027",
+      "link": "https://rbi.org.in/press-releases/government-stock-auction-results-cut-645790",
+      "attempts": 0,
+      "added": 1798852084
     }
   ]
 }
